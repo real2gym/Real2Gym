@@ -2,7 +2,7 @@
 
 **[Project page](https://real2gym.github.io/)** · **[Paper](https://arxiv.org/abs/2609.37089)** · **[Real2Sim Code](https://github.com/real2gym/Real2Gym)** · **[Agent Code](https://github.com/real2gym/R2G_Agent)**
 
-[Kerui Ren](https://scholar.google.com/citations?user=5kW5apkAAAAJ)\*, [Yingxiang Xu](https://github.com/LeoX0808)\*, Kaiwen Song, [Linning Xu](https://eveneveno.github.io/lnxu/), [Bo Dai](https://daibo.info/), [Mulin Yu](https://scholar.google.com/citations?user=w0Od3hQAAAAJ)†, [Tao Lu](https://scholar.google.com/citations?user=Ch28NiIAAAAJ)†
+[Kerui Ren](https://scholar.google.com/citations?user=5kW5apkAAAAJ)\*, [Yingxiang Xu](https://github.com/LeoX0808)\*, Kaiwen Song, [Linning Xu](https://eveneveno.github.io/lnxu/), Mu Huang, [Bo Dai](https://daibo.info/), [Mulin Yu](https://scholar.google.com/citations?user=w0Od3hQAAAAJ)†, [Tao Lu](https://scholar.google.com/citations?user=Ch28NiIAAAAJ)†
 
 \* Equal contribution. † Corresponding authors.
 
@@ -91,7 +91,7 @@ Please cite Real2Gym and record the exact tag or commit used:
 
 ```bibtex
 @software{real2gym,
-  author = {Ren, Kerui and Xu, Yingxiang and Song, Kaiwen and Xu, Linning and Dai, Bo and Yu, Mulin and Lu, Tao},
+  author = {Ren, Kerui and Xu, Yingxiang and Song, Kaiwen and Xu, Linning and Huang, Mu and Dai, Bo and Yu, Mulin and Lu, Tao},
   title = {{Real2Gym: Building Gyms from Videos, Bringing Skills to Robots}},
   year = {2026},
   url = {https://github.com/real2gym/Real2Gym}
